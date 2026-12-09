@@ -8,18 +8,27 @@ console.log("Task1_________________________________");
 // return confirm('Батьки дозволили?');
 // }
 // }
-function checkAge(age) {
-    return (age > 18) ? true :  confirm('Батьки дозволили?');
-}
-function checkAge2 (age2) {
-    return (age2 >18) || confirm('Батьки дозволили?');
-}
-alert( checkAge(17) );
-alert( checkAge2(20) );
+
+// function checkAge(age) {
+//     return (age > 18) ? true :  confirm('Батьки дозволили?');
+// }
+// function checkAge2 (age2) {
+//     return (age2 >18) || confirm('Батьки дозволили?');
+// }
+// alert( checkAge(17) );
+// alert( checkAge2(20) );
 
 console.log("\nTask2_________________________________");
+
 // ---2---
 // Напишіть функцію min(a, b), яка повертає менше з двох чисел a та b.
+
+function min(a,b) {
+    return (a === b)? "Числа рівні" : (a < b) ? a : b;
+}
+let res = min(10,10);
+console.log(res);
+
 console.log("\nTask3_________________________________");
 // ---3---
 // Перепишіть з використанням стрілкових функцій
